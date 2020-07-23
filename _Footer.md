@@ -1,1 +1,1 @@
-Get back to [ModestHost Readme](https://github.com/rafalkaron/ModestHost).
+Get back to [Hosty Readme](https://github.com/rafalkaron/ModestHost).
